@@ -681,7 +681,7 @@ footer {
     background-size: cover;
     height: 100vh;
     background-repeat: no-repeat;
-    background-position: right;
+    background-position: 50% center;
     overflow: hidden;
   }
 
@@ -790,6 +790,7 @@ footer {
     align-items: start;
     justify-content: start;
     gap: 1rem;
+    margin-top: 3rem;
   }
 
   .fv-feature {
@@ -853,4 +854,5 @@ footer {
   .cta-inner a {
     margin-top: 1.5rem;
   }
+
 }
